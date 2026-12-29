@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> このリポジトリは [samples-dotnet](https://github.com/kiyo7447/samples-dotnet/tree/main/signalr-chat) に統合しました。今後の更新は統合先で行います。
+
 # SignalR を使った簡単なチャットのサンプル
 
 ASP.NET SignalRの基本を試した、簡単なチャットのサンプルです。
